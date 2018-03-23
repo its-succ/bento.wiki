@@ -18,7 +18,7 @@
 # 注文状況取得
 
 ## リクエスト
-`GET /api/ordering/{week}`
+`GET /api/orders/all/{week}`
 
 ### パラメータ
 `week`: 対象週の月曜日の日付（yy-mm-dd）
